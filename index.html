@@ -1,691 +1,463 @@
-<!DOCTYPE html>
-<html lang="fr">
+<!doctype html>
+<html lang="fr" data-lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio de Hamma Tinni Abdoul Nasser — Ingénieur DevOps & Cloud">
-    <meta name="keywords" content="DevOps, Cloud, Docker, Python, FastAPI, Portfolio, ENSA, 1337">
-    <title>Hamma Tinni Abdoul Nasser — DevOps & Cloud</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <script src="https://unpkg.com/sweet-scroll/sweet-scroll.min.js"></script>
-
-    <link rel="stylesheet" href="./style.css"/>
-    <script src="./index.js" defer></script>
-
-    <link rel="icon" href="./favicon.ico">
-    <link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="./assets/icons/favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon-180x180.png">
-    <link rel="apple-touch-icon" sizes="152x152" href="./assets/icons/apple-touch-icon-152x152.png">
-    <link rel="apple-touch-icon" sizes="144x144" href="./assets/icons/apple-touch-icon-144x144.png">
-    <link rel="apple-touch-icon" sizes="120x120" href="./assets/icons/apple-touch-icon-120x120.png">
-    <link rel="apple-touch-icon" sizes="114x114" href="./assets/icons/apple-touch-icon-114x114.png">
-    <link rel="apple-touch-icon" sizes="76x76" href="./assets/icons/apple-touch-icon-76x76.png">
-    <link rel="apple-touch-icon" sizes="60x60" href="./assets/icons/apple-touch-icon-60x60.png">
-    <link rel="apple-touch-icon" sizes="57x57" href="./assets/icons/apple-touch-icon-57x57.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Abdoul Nasser Hamma Tinni — Cloud &amp; DevSecOps</title>
+<meta name="description" content="Élève-ingénieur Cloud & DevSecOps (ENSA Khouribga). Études de cas : PaaS auto-hébergé, microservices AWS ECS Fargate avec Terraform, pipeline CI/CD Jenkins. Stage PFE dès février 2027.">
+<meta name="author" content="Abdoul Nasser Hamma Tinni">
+<link rel="canonical" href="https://abdoul-nasser.me/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Abdoul Nasser Hamma Tinni — Cloud & DevSecOps">
+<meta property="og:description" content="De git push à HTTPS : études de cas cloud, DevOps et sécurité. Stage PFE dès février 2027.">
+<meta property="og:url" content="https://abdoul-nasser.me/">
+<meta property="og:image" content="https://abdoul-nasser.me/assets/img/portrait.webp">
+<meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1114" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon-180x180.png">
+<link rel="preload" href="assets/fonts/space-grotesk-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="theme.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Abdoul Nasser Hamma Tinni","jobTitle":"Élève-ingénieur Cloud & DevSecOps","alumniOf":"ENSA Khouribga","url":"https://abdoul-nasser.me/","email":"mailto:hammatinniabdoulnasser2@gmail.com","sameAs":["https://github.com/Abdoulnasse-8","https://www.linkedin.com/in/abdoul-nasser-hamma-tinni"],"knowsLanguage":["fr","en","ha","dje"]}
+</script>
+<script src="main.js" defer></script>
 </head>
 <body>
-<div class="editor">
-    <!-- Title Bar -->
-    <div class="title-bar">
-        <div class="title-bar__controls">
-            <span class="control control--close"></span>
-            <span class="control control--minimize"></span>
-            <span class="control control--maximize"></span>
-        </div>
-        <div class="title-bar__file">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-            portfolio.md — ~/portfolio
-        </div>
+<a class="skip" href="#main"><span lang="fr">Aller au contenu</span><span lang="en">Skip to content</span></a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><span class="mono">an</span><span class="dot"></span>hamma-tinni</a>
+    <nav aria-label="Navigation principale">
+      <ul class="links">
+        <li><a href="#projets"><span lang="fr">Projets</span><span lang="en">Projects</span></a></li>
+        <li><a href="#parcours"><span lang="fr">Parcours</span><span lang="en">Experience</span></a></li>
+        <li><a href="#competences"><span lang="fr">Compétences</span><span lang="en">Skills</span></a></li>
+        <li><a href="#notes">Notes</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="toggles">
+      <button class="tg" id="lang-btn" type="button" aria-label="EN — Switch to English"><span lang="fr">EN</span><span lang="en">FR</span></button>
+      <button class="tg" id="theme-btn" type="button" aria-label="Changer de thème">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      </button>
     </div>
+  </div>
+</header>
 
-    <div class="editor__body">
-        <!-- Sidebar -->
-        <aside class="sidebar">
-            <div class="sidebar__header">EXPLORER</div>
-            <nav class="sidebar__tree">
-                <a href="#hero" class="sidebar__link active">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-                    hero.md
-                </a>
-                <a href="#about" class="sidebar__link">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
-                    about.txt
-                </a>
-                <a href="#parcours" class="sidebar__link">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-                    parcours.log
-                </a>
-                <a href="#experiences" class="sidebar__link">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-                    experience.log
-                </a>
-                <a href="#projects" class="sidebar__link">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
-                    projects/
-                </a>
-                <a href="#skills" class="sidebar__link">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-                    skills.yaml
-                </a>
-                <a href="#certifications" class="sidebar__link">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15l-2 5l9-13h-5l2-5-9 13h5z"/></svg>
-                    certs.txt
-                </a>
-                <a href="#contact" class="sidebar__link">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22 6 12 13 2 6"/></svg>
-                    contact.sh
-                </a>
-            </nav>
-        </aside>
-
-        <!-- Main Content -->
-        <main class="main">
-            <!-- Hero -->
-            <section id="hero" class="section hero">
-                <div class="section__gutter">
-                    <span class="line-number">1</span>
-                    <span class="line-number">2</span>
-                    <span class="line-number">3</span>
-                    <span class="line-number">4</span>
-                    <span class="line-number">5</span>
-                    <span class="line-number">6</span>
-                    <span class="line-number">7</span>
-                    <span class="line-number">8</span>
-                    <span class="line-number">9</span>
-                    <span class="line-number">10</span>
-                </div>
-                <div class="section__content">
-                    <p class="comment">// portfolio.md</p>
-                    <br>
-                    <p class="comment">/* Welcome to my interactive portfolio */</p>
-                    <br>
-                    <div class="hero__content">
-                        <div class="hero__text">
-                            <h1 class="hero__title"><span class="keyword">class</span> <span class="function">Engineer</span> {</h1>
-                            <p class="hero__property">&nbsp;&nbsp;<span class="variable">name</span>: <span class="string">"Hamma Tinni Abdoul Nasser"</span>,</p>
-                            <p class="hero__property">&nbsp;&nbsp;<span class="variable">role</span>: <span class="string">"DevOps & Cloud Engineer"</span>,</p>
-                            <p class="hero__property">&nbsp;&nbsp;<span class="variable">location</span>: <span class="string">"ENSA Khouribga · 1337 Coding School"</span>,</p>
-                            <p class="hero__property">&nbsp;&nbsp;<span class="variable">passion</span>: <span class="string">"Building real systems, from VM to first user"</span>,</p>
-                            <h1 class="hero__title">}</h1>
-                            <br>
-                            <p class="comment">// Let's build something amazing together</p>
-                            <p><span class="prompt">$</span> <span class="command">echo</span> <span class="string">"Welcome to my terminal"</span> <span class="cursor">_</span></p>
-                        </div>
-                        <div class="hero__photo">
-                            <img src="./img/photo.webp" alt="Hamma Tinni Abdoul Nasser" class="hero__avatar"/>
-                            <div class="hero__status">
-                                <span class="status-dot"></span>
-                                <span>Available for opportunities</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="hero__buttons">
-                        <a href="#projects" class="btn btn--primary"><span class="prompt">$</span> ./explore_projects.sh</a>
-                        <a href="CV_Hamma_Tinni_Abdoul_Nasser.pdf" target="_blank" class="btn btn--outline"><span class="prompt">$</span> cat cv.pdf</a>
-                        <a href="#contact" class="btn btn--outline"><span class="prompt">$</span> vim contact.sh</a>
-                    </div>
-                    <div class="hero__socials">
-                        <a href="https://github.com/Abdoulnasse-8" target="_blank" class="social-link" aria-label="GitHub">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                        </a>
-                        <a href="https://linkedin.com" target="_blank" class="social-link" aria-label="LinkedIn">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                        </a>
-                        <a href="mailto:criminasser@gmail.com" class="social-link" aria-label="Email">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                        </a>
-                    </div>
-                </div>
-            </section>
-
-            <!-- About -->
-            <section id="about" class="section">
-                <div class="section__header">
-                    <span class="comment">// whoami</span>
-                    <p class="code-line"><span class="prompt">$</span> <span class="command">cat</span> about.txt</p>
-                </div>
-                <div class="section__gutter">
-                    <span class="line-number">1</span>
-                    <span class="line-number">2</span>
-                    <span class="line-number">3</span>
-                    <span class="line-number">4</span>
-                    <span class="line-number">5</span>
-                    <span class="line-number">6</span>
-                    <span class="line-number">7</span>
-                    <span class="line-number">8</span>
-                    <span class="line-number">9</span>
-                    <span class="line-number">10</span>
-                </div>
-                <div class="section__content">
-                    <div class="terminal-block">
-                        <p><span class="keyword">whoami</span> <span class="comment"># about me</span></p>
-                        <br>
-                        <p><span class="variable">Élève-ingénieur</span> en <span class="function">Génie Informatique</span> (option <span class="string">SCIL</span>)</p>
-                        <p>├── <span class="string">ENSA Khouribga</span> — Cycle Ingénieur</p>
-                        <p>└── <span class="string">1337 Coding School</span> — Réseau 42</p>
-                        <br>
-                        <p><span class="keyword">what_I_do</span>() {</p>
-                        <p>&nbsp;&nbsp;<span class="comment">// Building real systems</span></p>
-                        <p>&nbsp;&nbsp;<span class="keyword">return</span> <span class="string">"de la VM au premier user"</span>;</p>
-                        <p>}</p>
-                        <br>
-                        <p><span class="comment">// Chaque projet est déployé, testé et documenté — pas de maquettes</span></p>
-                    </div>
-                    <div class="about-stats">
-                        <div class="stat-card">
-                            <span class="stat-number" data-target="29">0</span>
-                            <span class="stat-label">Tests unitaires</span>
-                        </div>
-                        <div class="stat-card">
-                            <span class="stat-number" data-target="20">0</span>
-                            <span class="stat-label">Repositories</span>
-                        </div>
-                        <div class="stat-card">
-                            <span class="stat-number" data-target="6">0</span>
-                            <span class="stat-label">Certifications</span>
-                        </div>
-                        <div class="stat-card">
-                            <span class="stat-number" data-target="1">0</span>
-                            <span class="stat-label">PaaS en prod</span>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Parcours -->
-            <section id="parcours" class="section">
-                <div class="section__header">
-                    <span class="comment">// git log --oneline</span>
-                    <p class="code-line"><span class="prompt">$</span> <span class="command">git</span> log --oneline --graph</p>
-                </div>
-                <div class="section__gutter">
-                    <span class="line-number">1</span>
-                    <span class="line-number">2</span>
-                    <span class="line-number">3</span>
-                    <span class="line-number">4</span>
-                    <span class="line-number">5</span>
-                    <span class="line-number">6</span>
-                    <span class="line-number">7</span>
-                    <span class="line-number">8</span>
-                    <span class="line-number">9</span>
-                    <span class="line-number">10</span>
-                </div>
-                <div class="section__content">
-                    <div class="terminal-block">
-                        <p><span class="comment">* a1b2c3d</span> <span class="string">(HEAD -> main)</span> <span class="function">Recherche Stage PFE</span></p>
-                        <p><span class="comment">* e4f5g6h</span> <span class="string">(origin/main)</span> <span class="function">PFA Mini-Heroku — 1337</span></p>
-                        <p><span class="comment">* i7j8k9l</span> <span class="function">École 1337 Coding School</span></p>
-                        <p><span class="comment">* m0n1o2p</span> <span class="function">Cycle Ingénieur GI — ENSA Khouribga</span></p>
-                        <p><span class="comment">* q3r4s5t</span> <span class="function">DEUG Mathématiques & Informatique</span></p>
-                    </div>
-                    <div class="timeline">
-                        <div class="timeline__item">
-                            <div class="timeline__dot"></div>
-                            <div class="timeline__content">
-                                <span class="timeline__date">2021 — 2024</span>
-                                <h3 class="timeline__title">DEUG Mathématiques & Informatique</h3>
-                                <p class="timeline__desc">Faculté des Sciences Dhar El Mahraz, Fès. Formation fondamentale en mathématiques et informatique.</p>
-                            </div>
-                        </div>
-                        <div class="timeline__item">
-                            <div class="timeline__dot"></div>
-                            <div class="timeline__content">
-                                <span class="timeline__date">Sept 2024 → Juin 2027</span>
-                                <h3 class="timeline__title">Cycle Ingénieur GI — ENSA Khouribga</h3>
-                                <p class="timeline__desc">Option <span class="string">SCIL</span> (Sécurité, Cloud, Ingénierie Logicielle). Formation d'ingénieur en informatique.</p>
-                            </div>
-                        </div>
-                        <div class="timeline__item">
-                            <div class="timeline__dot"></div>
-                            <div class="timeline__content">
-                                <span class="timeline__date">Sept 2025 → Oct 2026</span>
-                                <h3 class="timeline__title">École 1337 Coding School</h3>
-                                <p class="timeline__desc">Réseau 42 — Common Core : <span class="function">libft</span>, <span class="function">ft_printf</span>, <span class="function">get_next_line</span>, <span class="function">push_swap</span>, minishell, cub3D, Philosophers...</p>
-                            </div>
-                        </div>
-                        <div class="timeline__item">
-                            <div class="timeline__dot"></div>
-                            <div class="timeline__content">
-                                <span class="timeline__date">Juillet — Août 2026</span>
-                                <h3 class="timeline__title">PFA Mini-Heroku — 1337</h3>
-                                <p class="timeline__desc">Plateforme <span class="string">PaaS self-hosted</span> — Git push → HTTPS en < 2 min. FastAPI, Docker, Caddy, 29 tests, scaling, rollback.</p>
-                            </div>
-                        </div>
-                        <div class="timeline__item timeline__item--active">
-                            <div class="timeline__dot"></div>
-                            <div class="timeline__content">
-                                <span class="timeline__date">Janvier/Février 2027</span>
-                                <h3 class="timeline__title">Recherche Stage PFE — 6 mois</h3>
-                                <p class="timeline__desc"><span class="string">Platform Engineer / DevOps</span> — En quête d'un stage PFE de 6 mois pour mettre en pratique mes compétences.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Expériences -->
-            <section id="experiences" class="section">
-                <div class="section__header">
-                    <span class="comment">// experience.log</span>
-                    <p class="code-line"><span class="prompt">$</span> <span class="command">cat</span> experience.log</p>
-                </div>
-                <div class="section__gutter">
-                    <span class="line-number">1</span>
-                    <span class="line-number">2</span>
-                    <span class="line-number">3</span>
-                    <span class="line-number">4</span>
-                    <span class="line-number">5</span>
-                    <span class="line-number">6</span>
-                    <span class="line-number">7</span>
-                    <span class="line-number">8</span>
-                    <span class="line-number">9</span>
-                    <span class="line-number">10</span>
-                </div>
-                <div class="section__content">
-                    <div class="experiences-grid">
-                        <div class="experience-card">
-                            <div class="experience-card__header">
-                                <span class="experience-card__badge">Stage PFA</span>
-                                <span class="experience-card__date">Juillet 2026 — Août 2026</span>
-                            </div>
-                            <h3 class="experience-card__title">Stagiaire DevOps & Cloud — 1337 Coding School</h3>
-                            <p class="experience-card__desc">Conception de <span class="string">Mini-Heroku</span>, plateforme PaaS automatisant les déploiements. Développement du plan de contrôle FastAPI, orchestration Docker. Architecture résiliente : health checks, Caddy HTTPS, métriques.</p>
-                            <div class="experience-card__tech">
-                                <span>Python</span><span>FastAPI</span><span>Docker</span><span>Caddy</span><span>SQLite</span>
-                            </div>
-                        </div>
-                        <div class="experience-card">
-                            <div class="experience-card__header">
-                                <span class="experience-card__badge">Stage Remote</span>
-                                <span class="experience-card__date">Sept 2025 — Avr 2026</span>
-                            </div>
-                            <h3 class="experience-card__title">Stagiaire Développeur Full-Stack — Dev4Smart</h3>
-                            <p class="experience-card__desc">Plateforme centralisée pour <span class="string">9 solutions logicielles</span> (Next.js, Node.js). Environnement sandbox interactif pour tests API temps réel.</p>
-                            <div class="experience-card__tech">
-                                <span>Next.js</span><span>Node.js</span><span>React</span><span>REST API</span>
-                            </div>
-                        </div>
-                        <div class="experience-card">
-                            <div class="experience-card__header">
-                                <span class="experience-card__badge">Bénévolat</span>
-                                <span class="experience-card__date">Sept 2025 — Fév 2026</span>
-                            </div>
-                            <h3 class="experience-card__title">Vice-Responsable Comité Conférences & Ateliers — ENSA</h3>
-                            <p class="experience-card__desc">Co-organisation <span class="string">Open Source Days v14</span> (200+ participants). Vice-responsable du comité conférences & ateliers, Club Open Source Days.</p>
-                            <div class="experience-card__tech">
-                                <span>Organisation</span><span>Communication</span><span>Open Source</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Projects -->
-            <section id="projects" class="section">
-                <div class="section__header">
-                    <span class="comment">// projects/</span>
-                    <p class="code-line"><span class="prompt">$</span> <span class="command">ls</span> -la projects/</p>
-                </div>
-                <div class="section__gutter">
-                    <span class="line-number">1</span>
-                    <span class="line-number">2</span>
-                    <span class="line-number">3</span>
-                    <span class="line-number">4</span>
-                    <span class="line-number">5</span>
-                    <span class="line-number">6</span>
-                    <span class="line-number">7</span>
-                    <span class="line-number">8</span>
-                    <span class="line-number">9</span>
-                    <span class="line-number">10</span>
-                </div>
-                <div class="section__content">
-                    <div class="projects-grid">
-                        <!-- Mini-Heroku -->
-                        <article class="project-card project-card--featured">
-                            <div class="project-card__header">
-                                <span class="project-card__badge project-card__badge--featured">★ FEATURED</span>
-                                <a href="https://github.com/Abdoulnasse-8/mini-heroku" target="_blank" class="project-card__link">
-                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
-                                </a>
-                            </div>
-                            <h3 class="project-card__title">Mini-Heroku</h3>
-                            <p class="project-card__desc">PaaS self-hosted — <code class="inline-code">git push → HTTPS en < 2 min</code></p>
-                            <div class="project-card__code">
-                                <pre><code><span class="comment"># Architecture</span>
-├── <span class="string">FastAPI</span> — Control plane
-├── <span class="string">Docker</span> — Build & run
-├── <span class="string">Caddy</span> — HTTPS proxy
-└── <span class="string">SQLite</span> — Metadata
-
-<span class="comment"># Features</span>
-<span class="check">✓</span> Git push deploy
-<span class="check">✓</span> Docker build auto
-<span class="check">✓</span> HTTPS Let's Encrypt
-<span class="check">✓</span> Env vars chiffrées
-<span class="check">✓</span> Logs SSE + Métriques
-<span class="check">✓</span> Scaling + Rollback
-<span class="check">✓</span> Add-ons PG/Redis
-<span class="check">✓</span> <span class="string">29 tests — 0 failed</span></code></pre>
-                            </div>
-                            <div class="project-card__tech">
-                                <span>Python</span><span>FastAPI</span><span>Docker</span><span>Caddy</span>
-                            </div>
-                            <a href="http://68.221.16.224:8000" target="_blank" class="project-card__btn project-card__btn--primary"><span class="prompt">$</span> ./open_demo.sh</a>
-                        </article>
-
-                        <!-- Cabinet Médical -->
-                        <article class="project-card">
-                            <div class="project-card__header">
-                                <span class="project-card__badge">3-Tier</span>
-                                <a href="https://github.com/Abdoulnasse-8/CabinetMedical" target="_blank" class="project-card__link">
-                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
-                                </a>
-                            </div>
-                            <h3 class="project-card__title">Cabinet Médical</h3>
-                            <p class="project-card__desc">App 3 tiers — Next.js + Spring Boot + PostgreSQL. Déployé sur Mini-Heroku.</p>
-                            <div class="project-card__tech">
-                                <span>Next.js</span><span>Spring Boot</span><span>PostgreSQL</span>
-                            </div>
-                            <a href="https://cabinetmedical.68.221.16.224.sslip.io" target="_blank" class="project-card__btn project-card__btn--outline"><span class="prompt">$</span> ./open_demo.sh</a>
-                        </article>
-
-                        <!-- Born2beroot -->
-                        <article class="project-card">
-                            <div class="project-card__header">
-                                <span class="project-card__badge">Security</span>
-                                <a href="https://github.com/Abdoulnasse-8/born2beroot" target="_blank" class="project-card__link">
-                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
-                                </a>
-                            </div>
-                            <h3 class="project-card__title">Born2beroot</h3>
-                            <p class="project-card__desc">Linux hardening — LVM encrypted, UFW, sudo rules, partitionnement sécurisé.</p>
-                            <div class="project-card__tech">
-                                <span>Linux</span><span>LVM</span><span>UFW</span><span>Bash</span>
-                            </div>
-                            <a href="https://github.com/Abdoulnasse-8/born2beroot" target="_blank" class="project-card__btn project-card__btn--outline"><span class="prompt">$</span> git log</a>
-                        </article>
-
-                        <!-- Dev4Smart -->
-                        <article class="project-card">
-                            <div class="project-card__header">
-                                <span class="project-card__badge">Full-Stack</span>
-                                <a href="https://github.com/Abdoulnasse-8/dev4smart" target="_blank" class="project-card__link">
-                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
-                                </a>
-                            </div>
-                            <h3 class="project-card__title">Dev4Smart — Full-Stack</h3>
-                            <p class="project-card__desc">Plateforme centralisée pour 9 solutions logicielles. Sandbox API testing.</p>
-                            <div class="project-card__tech">
-                                <span>Next.js</span><span>Node.js</span><span>React</span>
-                            </div>
-                            <a href="https://github.com/Abdoulnasse-8/dev4smart" target="_blank" class="project-card__btn project-card__btn--outline"><span class="prompt">$</span> git log</a>
-                        </article>
-
-                        <!-- libft-42 -->
-                        <article class="project-card">
-                            <div class="project-card__header">
-                                <span class="project-card__badge">C</span>
-                                <a href="https://github.com/Abdoulnasse-8/libft-42" target="_blank" class="project-card__link">
-                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
-                                </a>
-                            </div>
-                            <h3 class="project-card__title">libft-42</h3>
-                            <p class="project-card__desc">C library — fonctions standard réimplémentées. Premier projet à 1337.</p>
-                            <div class="project-card__tech">
-                                <span>C</span><span>Makefile</span>
-                            </div>
-                            <a href="https://github.com/Abdoulnasse-8/libft-42" target="_blank" class="project-card__btn project-card__btn--outline"><span class="prompt">$</span> git log</a>
-                        </article>
-
-                        <!-- neetcode-submissions -->
-                        <article class="project-card">
-                            <div class="project-card__header">
-                                <span class="project-card__badge">Algorithms</span>
-                                <a href="https://github.com/Abdoulnasse-8/neetcode-submissions" target="_blank" class="project-card__link">
-                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
-                                </a>
-                            </div>
-                            <h3 class="project-card__title">neetcode-submissions</h3>
-                            <p class="project-card__desc">LeetCode solutions in Python — data structures & algorithms.</p>
-                            <div class="project-card__tech">
-                                <span>Python</span><span>LeetCode</span>
-                            </div>
-                            <a href="https://github.com/Abdoulnasse-8/neetcode-submissions" target="_blank" class="project-card__btn project-card__btn--outline"><span class="prompt">$</span> git log</a>
-                        </article>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Skills -->
-            <section id="skills" class="section">
-                <div class="section__header">
-                    <span class="comment">// tree skills/</span>
-                    <p class="code-line"><span class="prompt">$</span> <span class="command">tree</span> skills/</p>
-                </div>
-                <div class="section__gutter">
-                    <span class="line-number">1</span>
-                    <span class="line-number">2</span>
-                    <span class="line-number">3</span>
-                    <span class="line-number">4</span>
-                    <span class="line-number">5</span>
-                    <span class="line-number">6</span>
-                    <span class="line-number">7</span>
-                    <span class="line-number">8</span>
-                    <span class="line-number">9</span>
-                    <span class="line-number">10</span>
-                </div>
-                <div class="section__content">
-                    <div class="terminal-block">
-                        <p>skills/</p>
-                        <p>├── <span class="function">backend/</span></p>
-                        <p>│   ├── <span class="string">Python (FastAPI)</span></p>
-                        <p>│   ├── <span class="string">Java (Jakarta EE)</span></p>
-                        <p>│   ├── <span class="string">JavaScript (React, Next.js)</span></p>
-                        <p>│   ├── <span class="string">Go</span></p>
-                        <p>│   └── <span class="string">C/C++</span></p>
-                        <p>├── <span class="function">cloud/</span></p>
-                        <p>│   ├── <span class="string">Docker</span></p>
-                        <p>│   ├── <span class="string">Kubernetes</span></p>
-                        <p>│   ├── <span class="string">Caddy / Nginx</span></p>
-                        <p>│   └── <span class="string">Oracle Cloud (OCI)</span></p>
-                        <p>├── <span class="function">data/</span></p>
-                        <p>│   ├── <span class="string">Spark</span></p>
-                        <p>│   ├── <span class="string">Kafka</span></p>
-                        <p>│   └── <span class="string">NoSQL</span></p>
-                        <p>├── <span class="function">devops/</span></p>
-                        <p>│   ├── <span class="string">Git / GitHub</span></p>
-                        <p>│   ├── <span class="string">GitHub Actions</span></p>
-                        <p>│   └── <span class="string">Bash</span></p>
-                        <p>└── <span class="function">security/</span></p>
-                        <p>&nbsp;&nbsp;&nbsp;├── <span class="string">Linux / Unix</span></p>
-                        <p>&nbsp;&nbsp;&nbsp;└── <span class="string">LVM, UFW</span></p>
-                    </div>
-                    <div class="skills-bars">
-                        <div class="skill-bar-item">
-                            <span class="skill-bar__name">Python (FastAPI)</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
-                        </div>
-                        <div class="skill-bar-item">
-                            <span class="skill-bar__name">Docker</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
-                        </div>
-                        <div class="skill-bar-item">
-                            <span class="skill-bar__name">Git / GitHub</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
-                        </div>
-                        <div class="skill-bar-item">
-                            <span class="skill-bar__name">Linux / Unix</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
-                        </div>
-                        <div class="skill-bar-item">
-                            <span class="skill-bar__name">Bash</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
-                        </div>
-                        <div class="skill-bar-item">
-                            <span class="skill-bar__name">Java (Jakarta EE)</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
-                        </div>
-                        <div class="skill-bar-item">
-                            <span class="skill-bar__name">Caddy / Nginx</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
-                        </div>
-                        <div class="skill-bar-item">
-                            <span class="skill-bar__name">Kubernetes</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
-                        </div>
-                        <div class="skill-bar-item">
-                            <span class="skill-bar__name">Go</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
-                        </div>
-                        <div class="skill-bar-item">
-                            <span class="skill-bar__name">Oracle Cloud (OCI)</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Certifications -->
-            <section id="certifications" class="section">
-                <div class="section__header">
-                    <span class="comment">// certs.txt</span>
-                    <p class="code-line"><span class="prompt">$</span> <span class="command">cat</span> certs.txt</p>
-                </div>
-                <div class="section__gutter">
-                    <span class="line-number">1</span>
-                    <span class="line-number">2</span>
-                    <span class="line-number">3</span>
-                    <span class="line-number">4</span>
-                    <span class="line-number">5</span>
-                    <span class="line-number">6</span>
-                    <span class="line-number">7</span>
-                    <span class="line-number">8</span>
-                    <span class="line-number">9</span>
-                    <span class="line-number">10</span>
-                </div>
-                <div class="section__content">
-                    <div class="cert-grid">
-                        <div class="cert-card">
-                            <div class="cert-card__icon">☁️</div>
-                            <h3 class="cert-card__title">Oracle Cloud</h3>
-                            <p class="cert-card__desc">OCI Foundations Associate</p>
-                            <span class="cert-card__id">1Z0-1085-26 — 2026</span>
-                        </div>
-                        <div class="cert-card">
-                            <div class="cert-card__icon">🎩</div>
-                            <h3 class="cert-card__title">Red Hat</h3>
-                            <p class="cert-card__desc">System Administration I (RH124)</p>
-                            <span class="cert-card__id">2026</span>
-                        </div>
-                        <div class="cert-card">
-                            <div class="cert-card__icon">🐳</div>
-                            <h3 class="cert-card__title">1337 Coding School</h3>
-                            <p class="cert-card__desc">Missing Layer — Docker & Kubernetes</p>
-                            <span class="cert-card__id">1337/42 — 2026</span>
-                        </div>
-                        <div class="cert-card cert-card--progress">
-                            <div class="cert-card__icon">🏗️</div>
-                            <h3 class="cert-card__title">AWS Solutions Architect</h3>
-                            <p class="cert-card__desc">Professional — Manara Tech</p>
-                            <span class="cert-card__id">En cours</span>
-                        </div>
-                        <div class="cert-card cert-card--progress">
-                            <div class="cert-card__icon">☁️</div>
-                            <h3 class="cert-card__title">OCI Architect Associate</h3>
-                            <p class="cert-card__desc">Oracle Cloud Infrastructure</p>
-                            <span class="cert-card__id">En cours</span>
-                        </div>
-                        <div class="cert-card cert-card--progress">
-                            <div class="cert-card__icon">🌐</div>
-                            <h3 class="cert-card__title">CCNA — Cisco</h3>
-                            <p class="cert-card__desc">Introduction to Networks</p>
-                            <span class="cert-card__id">En cours</span>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Contact -->
-            <section id="contact" class="section">
-                <div class="section__header">
-                    <span class="comment">// vim contact.sh</span>
-                    <p class="code-line"><span class="prompt">$</span> <span class="command">vim</span> contact.sh</p>
-                </div>
-                <div class="section__gutter">
-                    <span class="line-number">1</span>
-                    <span class="line-number">2</span>
-                    <span class="line-number">3</span>
-                    <span class="line-number">4</span>
-                    <span class="line-number">5</span>
-                    <span class="line-number">6</span>
-                    <span class="line-number">7</span>
-                    <span class="line-number">8</span>
-                    <span class="line-number">9</span>
-                    <span class="line-number">10</span>
-                </div>
-                <div class="section__content">
-                    <div class="terminal-block">
-                        <p><span class="comment">#!/bin/bash</span></p>
-                        <p><span class="comment"># contact.sh — Send me a message</span></p>
-                    </div>
-                    <div class="contact">
-                        <form class="contact__form" id="contactForm">
-                            <div class="contact__field-wrapper">
-                                <label for="contactNameTxt"><span class="variable">NAME</span>=</label>
-                                <input id="contactNameTxt" type="text" placeholder='"Your name"' required/>
-                            </div>
-                            <div class="contact__field-wrapper">
-                                <label for="contactEmailTxt"><span class="variable">EMAIL</span>=</label>
-                                <input id="contactEmailTxt" type="email" placeholder='"your@email.com"' required/>
-                            </div>
-                            <div class="contact__field-wrapper">
-                                <label for="contactDescriptionTxt"><span class="variable">MESSAGE</span>=</label>
-                                <textarea id="contactDescriptionTxt" placeholder='"Your message..."' required></textarea>
-                            </div>
-                            <button type="submit" class="contact__submit-btn"><span class="prompt">$</span> ./send_message.sh</button>
-                        </form>
-                        <div class="contact__info">
-                            <div class="terminal-block">
-                                <p><span class="comment"># Quick links</span></p>
-                                <p><span class="command">echo</span> <span class="string">"criminasser@gmail.com"</span> | <span class="command">mail</span></p>
-                                <p><span class="command">open</span> <span class="string">"https://github.com/Abdoulnasse-8"</span></p>
-                                <p><span class="command">open</span> <span class="string">"https://linkedin.com"</span></p>
-                                <p><span class="command">open</span> <span class="string">"http://68.221.16.224:8000"</span> <span class="comment"># Mini-Heroku demo</span></p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Footer -->
-            <footer class="footer">
-                <p class="comment">/* © 2026 Hamma Tinni Abdoul Nasser — ENSA Khouribga · 1337 Coding School */</p>
-                <p class="comment">// Built with ❤️ and a terminal</p>
-            </footer>
-        </main>
+<main id="main">
+<!-- ============ HERO ============ -->
+<section class="hero wrap" id="top">
+  <div class="hero-text">
+    <p class="status"><span class="pulse" aria-hidden="true"></span>
+      <span lang="fr">Disponible pour un stage PFE de 6 mois · février 2027</span>
+      <span lang="en">Available for a 6-month internship · February 2027</span></p>
+    <h1>
+      <span lang="fr">J'automatise le chemin entre un <code>git push</code> et une application en&nbsp;HTTPS.</span>
+      <span lang="en">I automate the path from a <code>git push</code> to an app running on&nbsp;HTTPS.</span>
+    </h1>
+    <p class="lead">
+      <span lang="fr">Abdoul Nasser Hamma Tinni, élève-ingénieur en dernière année à l'ENSA Khouribga, option Sécurité, Cloud &amp; Ingénierie Logicielle. Je construis des plateformes de déploiement, de l'infrastructure as code et des pipelines CI/CD, avec la sécurité intégrée dès le départ.</span>
+      <span lang="en">Abdoul Nasser Hamma Tinni, final-year engineering student at ENSA Khouribga, Security, Cloud &amp; Software Engineering track. I build deployment platforms, infrastructure as code and CI/CD pipelines, with security built in from the start.</span>
+    </p>
+    <div class="cta">
+      <a class="btn primary" href="#projets"><span lang="fr">Voir les études de cas</span><span lang="en">See the case studies</span></a>
+      <a class="btn" href="assets/cv/Abdoul_Nasser_Hamma_Tinni_CV_FR.pdf" lang="fr" download>CV (PDF)</a>
+      <a class="btn" href="assets/cv/Abdoul_Nasser_Hamma_Tinni_CV_EN.pdf" lang="en" download>Resume (PDF)</a>
+      <a class="btn ghost" href="#contact">Contact</a>
     </div>
+    <ul class="badges" aria-label="Certifications">
+      <li>AWS Certified Cloud Practitioner</li>
+      <li>OCI Foundations Associate</li>
+      <li>1337 · 42 Network</li>
+    </ul>
+  </div>
+  <figure class="portrait">
+    <img src="assets/img/portrait.webp" width="360" height="450" alt="Portrait d'Abdoul Nasser Hamma Tinni" fetchpriority="high">
+    <figcaption class="mono">Niamey → Khouribga</figcaption>
+  </figure>
+</section>
 
-    <!-- Status Bar -->
-    <div class="status-bar">
-        <div class="status-bar__left">
-            <span class="status-bar__branch">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><path d="M6 9v12"/></svg>
-                main
-            </span>
-            <span>0 errors</span>
-            <span>0 warnings</span>
-        </div>
-        <div class="status-bar__right">
-            <span>UTF-8</span>
-            <span>Markdown</span>
-            <span>Ln 1, Col 1</span>
-        </div>
+<!-- ============ PROOF STRIP ============ -->
+<section class="strip" aria-label="Chiffres clés">
+  <div class="wrap strip-in">
+    <div><b data-count="68">68</b><span lang="fr">ressources AWS décrites en Terraform</span><span lang="en">AWS resources defined in Terraform</span></div>
+    <div><b data-count="14">14</b><span lang="fr">mois de stage en équipe internationale</span><span lang="en">months of internship in an international team</span></div>
+    <div><b data-count="3">3</b><span lang="fr">microservices sur ECS Fargate, 2 zones</span><span lang="en">microservices on ECS Fargate, 2 AZs</span></div>
+    <div><b>~0,50&nbsp;$</b><span lang="fr">coût total du lab AWS, détruit après tests</span><span lang="en">total AWS lab cost, destroyed after testing</span></div>
+  </div>
+</section>
+
+<!-- ============ CASE STUDIES ============ -->
+<section class="wrap section" id="projets">
+  <header class="sec-head">
+    <p class="kicker mono">01 / <span lang="fr">études de cas</span><span lang="en">case studies</span></p>
+    <h2><span lang="fr">Ce que j'ai construit, et pourquoi c'est construit comme ça</span><span lang="en">What I built, and why it is built that way</span></h2>
+  </header>
+
+  <!-- Case 1: Mini-Heroku -->
+  <article class="case reveal" id="mini-heroku">
+    <div class="case-meta">
+      <p class="tag mono">PaaS · Python · Docker</p>
+      <h3>Mini-Heroku</h3>
+      <p class="sub"><span lang="fr">Plateforme de déploiement auto-hébergée · projet de fin d'année ENSA · VM Microsoft Azure · juil.–août 2026</span><span lang="en">Self-hosted deployment platform · ENSA end-of-year project · Microsoft Azure VM · Jul–Aug 2026</span></p>
     </div>
-</div>
+    <div class="case-body">
+      <div class="block">
+        <h4><span lang="fr">Le problème</span><span lang="en">The problem</span></h4>
+        <p><span lang="fr">Mettre une application en ligne demande d'enchaîner à la main : récupérer le code, construire l'image, lancer le conteneur, configurer le proxy et le certificat. J'ai voulu qu'un simple <code>git push</code> fasse tout, comme sur Heroku ou Render.</span><span lang="en">Putting an app online means chaining manual steps: fetch the code, build the image, start the container, configure the proxy and certificate. I wanted a single <code>git push</code> to do it all, like Heroku or Render.</span></p>
+      </div>
+      <div class="diagram" role="img" aria-label="Architecture Mini-Heroku : git push, serveur Git SSH, plan de contrôle FastAPI avec builder, runner et releases, puis Caddy en HTTPS vers l'application">
+        <div class="scroll">
+        <svg viewBox="0 0 920 270" class="d">
+          <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="d-head"/></marker></defs>
+          <rect x="6" y="100" width="124" height="64" rx="8" class="d-box"/>
+          <text x="68" y="127" class="d-t">git push</text>
+          <text x="68" y="149" class="d-s" lang="fr">développeur</text><text x="68" y="149" class="d-s" lang="en">developer</text>
+          <path d="M130 132H162" class="d-ln" marker-end="url(#ar)"/>
+          <rect x="164" y="100" width="134" height="64" rx="8" class="d-box"/>
+          <text x="231" y="127" class="d-t">Git · SSH</text>
+          <text x="231" y="149" class="d-s">post-receive hook</text>
+          <path d="M298 132H326" class="d-ln" marker-end="url(#ar)"/>
+          <rect x="328" y="10" width="320" height="250" rx="10" class="d-zone"/>
+          <text x="488" y="36" class="d-t acc" lang="fr">Plan de contrôle FastAPI</text><text x="488" y="36" class="d-t acc" lang="en">FastAPI control plane</text>
+          <rect x="344" y="52" width="288" height="60" rx="7" class="d-box"/>
+          <text x="360" y="76" class="d-l">Builder</text>
+          <text x="360" y="98" class="d-s l">git clone → docker build → registry</text>
+          <rect x="344" y="122" width="288" height="60" rx="7" class="d-box"/>
+          <text x="360" y="146" class="d-l">Runner</text>
+          <text x="360" y="168" class="d-s l" lang="fr">limites CPU/RAM · health check</text><text x="360" y="168" class="d-s l" lang="en">CPU/RAM limits · health check</text>
+          <rect x="344" y="192" width="288" height="60" rx="7" class="d-box"/>
+          <text x="360" y="216" class="d-l">Releases</text>
+          <text x="360" y="238" class="d-s l">versions · scaling · rollback</text>
+          <path d="M648 132H674" class="d-ln" marker-end="url(#ar)"/>
+          <rect x="676" y="100" width="130" height="64" rx="8" class="d-box acc"/>
+          <text x="741" y="127" class="d-t">Caddy · HTTPS</text>
+          <text x="741" y="149" class="d-s">Let's Encrypt</text>
+          <path d="M806 132H826" class="d-ln" marker-end="url(#ar)"/>
+          <rect x="828" y="100" width="88" height="64" rx="8" class="d-box"/>
+          <text x="872" y="127" class="d-t">app</text>
+          <text x="872" y="149" class="d-s" lang="fr">sous-domaine</text><text x="872" y="149" class="d-s" lang="en">subdomain</text>
+        </svg>
+        </div>
+      </div>
+      <div class="cols">
+        <div class="block">
+          <h4><span lang="fr">Ce que j'ai fait</span><span lang="en">What I did</span></h4>
+          <ul>
+            <li><span lang="fr">Automatisé en Python toute la mise en service : réception du push, build Docker, registre local, lancement du conteneur.</span><span lang="en">Automated the whole rollout in Python: push received, Docker build, local registry, container start.</span></li>
+            <li><span lang="fr">Exposé chaque application sur son sous-domaine en HTTPS derrière Caddy, avec certificats Let's Encrypt automatiques.</span><span lang="en">Exposed each app on its own HTTPS subdomain behind Caddy, with automatic Let's Encrypt certificates.</span></li>
+            <li><span lang="fr">Ajouté l'exploitation : logs en temps réel (SSE), métriques CPU/RAM, scaling, historique des versions et rollback, add-ons PostgreSQL et Redis.</span><span lang="en">Added operations: real-time logs (SSE), CPU/RAM metrics, scaling, release history and rollback, PostgreSQL and Redis add-ons.</span></li>
+            <li><span lang="fr">Livré une CLI, une interface web et des tests pytest.</span><span lang="en">Shipped a CLI, a web UI and pytest tests.</span></li>
+          </ul>
+        </div>
+        <div class="block">
+          <h4><span lang="fr">Choix de sécurité</span><span lang="en">Security choices</span></h4>
+          <ul>
+            <li><span lang="fr">Variables d'environnement chiffrées (Fernet), jamais stockées en clair.</span><span lang="en">Environment variables encrypted (Fernet), never stored in plain text.</span></li>
+            <li><span lang="fr">Jetons d'API hachés en base, avec rotation et expiration.</span><span lang="en">API tokens hashed in the database, with rotation and expiry.</span></li>
+            <li><span lang="fr">Limitation de débit sur l'authentification et protection CSRF de l'interface web.</span><span lang="en">Rate limiting on authentication and CSRF protection on the web UI.</span></li>
+          </ul>
+          <h4><span lang="fr">Prochaine étape</span><span lang="en">Next step</span></h4>
+          <p><span lang="fr">Un tableau de bord Prometheus/Grafana pour suivre la plateforme elle-même.</span><span lang="en">A Prometheus/Grafana dashboard to monitor the platform itself.</span></p>
+        </div>
+      </div>
+      <div class="case-foot">
+        <ul class="stack mono"><li>Python</li><li>FastAPI</li><li>Docker</li><li>Caddy</li><li>SQLite</li><li>Linux</li><li>Azure</li></ul>
+        <a class="link" href="https://github.com/Abdoulnasse-8/mini-heroku" rel="noopener"><span lang="fr">Code source</span><span lang="en">Source code</span> →</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- Case 2: ECS -->
+  <article class="case reveal" id="ecs">
+    <div class="case-meta">
+      <p class="tag mono">AWS · Terraform · Microservices</p>
+      <h3><span lang="fr">Microservices sur ECS Fargate</span><span lang="en">Microservices on ECS Fargate</span></h3>
+      <p class="sub"><span lang="fr">Projet de fin de formation AWS Solutions Architect – Associate · déployé, testé puis détruit sur AWS (eu-north-1)</span><span lang="en">AWS Solutions Architect – Associate training capstone · deployed, tested, then destroyed on AWS (eu-north-1)</span></p>
+    </div>
+    <div class="case-body">
+      <div class="block">
+        <h4><span lang="fr">Le problème</span><span lang="en">The problem</span></h4>
+        <p><span lang="fr">Découper une application Node.js monolithique en trois services (Auth, Orders, Notifications) qui se trouvent entre eux, partagent les sessions et ne contiennent aucun secret, le tout reproductible avec une seule commande.</span><span lang="en">Split a monolithic Node.js app into three services (Auth, Orders, Notifications) that discover each other, share sessions and hold no secrets, all reproducible with one command.</span></p>
+      </div>
+      <div class="diagram" role="img" aria-label="Architecture AWS : client, Application Load Balancer, trois services Fargate en sous-réseaux privés sur deux zones, Cloud Map, Redis, Secrets Manager, ECR et X-Ray">
+        <div class="scroll">
+        <svg viewBox="0 0 920 340" class="d">
+          <rect x="150" y="10" width="560" height="320" rx="12" class="d-zone dash"/>
+          <text x="166" y="32" class="d-s l mono-t">VPC · eu-north-1</text>
+          <rect x="330" y="44" width="366" height="272" rx="10" class="d-zone"/>
+          <text x="346" y="66" class="d-s l mono-t" lang="fr">sous-réseaux privés · 2 AZ</text><text x="346" y="66" class="d-s l mono-t" lang="en">private subnets · 2 AZs</text>
+          <rect x="10" y="146" width="104" height="60" rx="8" class="d-box"/>
+          <text x="62" y="181" class="d-t">Client</text>
+          <path d="M114 176H166" class="d-ln" marker-end="url(#ar)"/>
+          <rect x="168" y="128" width="130" height="96" rx="8" class="d-box acc"/>
+          <text x="233" y="166" class="d-t">ALB</text>
+          <text x="233" y="186" class="d-s" lang="fr">routage par chemin</text><text x="233" y="186" class="d-s" lang="en">path routing</text>
+          <text x="233" y="204" class="d-s" lang="fr">seul point public</text><text x="233" y="204" class="d-s" lang="en">only public entry</text>
+          <path d="M298 160C318 160 320 108 346 108" class="d-ln" marker-end="url(#ar)"/>
+          <path d="M298 176H346" class="d-ln" marker-end="url(#ar)"/>
+          <path d="M298 192C318 192 320 252 346 252" class="d-ln" marker-end="url(#ar)"/>
+          <rect x="348" y="80" width="150" height="56" rx="7" class="d-box"/>
+          <text x="364" y="104" class="d-l">Auth</text><text x="364" y="124" class="d-s l mono-t">/api/auth/*</text>
+          <rect x="348" y="152" width="150" height="56" rx="7" class="d-box"/>
+          <text x="364" y="176" class="d-l">Orders</text><text x="364" y="196" class="d-s l mono-t">/api/orders/*</text>
+          <rect x="348" y="224" width="150" height="56" rx="7" class="d-box"/>
+          <text x="364" y="248" class="d-l">Notifications</text><text x="364" y="268" class="d-s l mono-t">/api/notifications/*</text>
+          <rect x="530" y="80" width="150" height="56" rx="7" class="d-box"/>
+          <text x="605" y="104" class="d-t">ElastiCache Redis</text><text x="605" y="124" class="d-s">sessions</text>
+          <rect x="530" y="164" width="150" height="56" rx="7" class="d-box"/>
+          <text x="605" y="188" class="d-t">Cloud Map</text><text x="605" y="208" class="d-s mono-t">*.ecs.local</text>
+          <path d="M498 108H528" class="d-ln" marker-end="url(#ar)"/>
+          <path d="M498 180H528" class="d-ln dash" marker-end="url(#ar)"/>
+          <text x="605" y="262" class="d-s" lang="fr">Orders appelle Auth et</text><text x="605" y="262" class="d-s" lang="en">Orders calls Auth and</text>
+          <text x="605" y="278" class="d-s" lang="fr">Notifications via DNS</text><text x="605" y="278" class="d-s" lang="en">Notifications via DNS</text>
+          <rect x="730" y="20" width="180" height="56" rx="7" class="d-box"/>
+          <text x="820" y="44" class="d-t">Secrets Manager</text><text x="820" y="64" class="d-s" lang="fr">injectés au démarrage</text><text x="820" y="64" class="d-s" lang="en">injected at start</text>
+          <rect x="730" y="96" width="180" height="56" rx="7" class="d-box warn"/>
+          <text x="820" y="120" class="d-t">ECR</text><text x="820" y="140" class="d-s" lang="fr">scan → 1 CVE critique</text><text x="820" y="140" class="d-s" lang="en">scan → 1 critical CVE</text>
+          <rect x="730" y="172" width="180" height="56" rx="7" class="d-box"/>
+          <text x="820" y="196" class="d-t">X-Ray</text><text x="820" y="216" class="d-s" lang="fr">traces · sidecar</text><text x="820" y="216" class="d-s" lang="en">traces · sidecar</text>
+          <rect x="730" y="248" width="180" height="56" rx="7" class="d-box"/>
+          <text x="820" y="272" class="d-t">IAM · CloudWatch</text><text x="820" y="292" class="d-s" lang="fr">2 rôles · logs</text><text x="820" y="292" class="d-s" lang="en">2 roles · logs</text>
+          <path d="M698 176H728" class="d-ln dash"/>
+        </svg>
+        </div>
+      </div>
+      <div class="cols">
+        <div class="block">
+          <h4><span lang="fr">Ce que j'ai fait</span><span lang="en">What I did</span></h4>
+          <ul>
+            <li><span lang="fr">Décrit toute l'infrastructure en Terraform (68 ressources), avec un seul <code>for_each</code> sur une table des services.</span><span lang="en">Defined the whole infrastructure in Terraform (68 resources), with a single <code>for_each</code> over a service map.</span></li>
+            <li><span lang="fr">Placé les conteneurs et Redis en sous-réseaux privés sur 2 zones ; seul l'ALB est public, groupes de sécurité chaînés ALB → tâches → Redis.</span><span lang="en">Placed containers and Redis in private subnets across 2 AZs; only the ALB is public, with chained security groups ALB → tasks → Redis.</span></li>
+            <li><span lang="fr">Séparé le rôle d'exécution (ECS) du rôle de tâche (code), injecté les secrets depuis Secrets Manager, tracé les appels avec X-Ray.</span><span lang="en">Separated the execution role (ECS) from the task role (code), injected secrets from Secrets Manager, traced calls with X-Ray.</span></li>
+            <li><span lang="fr">Activé le rollback automatique des déploiements (circuit breaker ECS).</span><span lang="en">Enabled automatic deployment rollback (ECS circuit breaker).</span></li>
+          </ul>
+        </div>
+        <div class="block finding">
+          <h4><span lang="fr">Ce que les tests ont révélé</span><span lang="en">What testing revealed</span></h4>
+          <p><span lang="fr">Le scan ECR à la publication a trouvé <strong>une CVE critique dans zlib</strong>, dans l'image Alpine de base. En production, je mettrais à jour l'image et je ferais échouer le pipeline sur toute vulnérabilité critique.</span><span lang="en">The ECR scan on push found <strong>a critical CVE in zlib</strong>, in the Alpine base image. In production, I would update the image and make the pipeline fail on any critical finding.</span></p>
+          <h4><span lang="fr">Limites assumées</span><span lang="en">Known limits</span></h4>
+          <p><span lang="fr">Tailles de lab pour limiter le coût (1 tâche par service, 1 NAT, Redis sans TLS). Le pipeline blue/green CodePipeline est prêt dans le dépôt mais n'a pas encore été exécuté.</span><span lang="en">Lab sizing to limit cost (1 task per service, 1 NAT, Redis without TLS). The CodePipeline blue/green pipeline is ready in the repo but has not been run yet.</span></p>
+        </div>
+      </div>
+      <div class="shots">
+        <figure><img src="assets/img/ecs-xray-service-map.webp" loading="lazy" decoding="async" width="1200" height="528" alt="Carte des services AWS X-Ray : Orders appelle Auth et Notifications"><figcaption><span lang="fr">Carte X-Ray</span><span lang="en">X-Ray service map</span></figcaption></figure>
+        <figure><img src="assets/img/ecs-ecr-scan.webp" loading="lazy" decoding="async" width="1200" height="544" alt="Résultat du scan d'image Amazon ECR"><figcaption><span lang="fr">Scan ECR</span><span lang="en">ECR scan</span></figcaption></figure>
+        <figure><img src="assets/img/ecs-curl-tests.webp" loading="lazy" decoding="async" width="780" height="572" alt="Tests de bout en bout via l'ALB avec curl"><figcaption><span lang="fr">Tests de bout en bout</span><span lang="en">End-to-end tests</span></figcaption></figure>
+      </div>
+      <div class="case-foot">
+        <ul class="stack mono"><li>Terraform</li><li>ECS Fargate</li><li>ALB</li><li>Cloud Map</li><li>Secrets Manager</li><li>ElastiCache</li><li>X-Ray</li><li>Docker</li></ul>
+        <a class="link" href="https://github.com/Abdoulnasse-8/Containerized-Microservices-with-ECS-Fargate-and-Service-Discovery" rel="noopener"><span lang="fr">Code et preuves</span><span lang="en">Code and evidence</span> →</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- Case 3: SmartCampus -->
+  <article class="case reveal" id="smartcampus">
+    <div class="case-meta">
+      <p class="tag mono">CI/CD · Jenkins · Docker</p>
+      <h3>SmartCampus</h3>
+      <p class="sub"><span lang="fr">Chaîne DevOps d'une application de réservation de salles · projet ENSA · oct. 2026 – en cours</span><span lang="en">DevOps chain for a room-booking app · ENSA project · Oct 2026 – ongoing</span></p>
+    </div>
+    <div class="case-body">
+      <div class="diagram" role="img" aria-label="Pipeline SmartCampus : push, Jenkins Checkout, Build, Test, artefact archivé, image Docker multi-stage et Docker Compose ; en cours Kubernetes, IaC et monitoring">
+        <div class="scroll">
+        <svg viewBox="0 0 920 200" class="d">
+          <rect x="10" y="40" width="100" height="56" rx="8" class="d-box"/>
+          <text x="60" y="73" class="d-t">git push</text>
+          <path d="M110 68H146" class="d-ln" marker-end="url(#ar)"/>
+          <rect x="148" y="18" width="440" height="100" rx="10" class="d-zone"/>
+          <text x="164" y="40" class="d-s l mono-t">Jenkinsfile</text>
+          <rect x="164" y="52" width="120" height="50" rx="7" class="d-box"/><text x="224" y="82" class="d-t">Checkout</text>
+          <path d="M284 77H306" class="d-ln" marker-end="url(#ar)"/>
+          <rect x="308" y="52" width="120" height="50" rx="7" class="d-box"/><text x="368" y="82" class="d-t">Build</text>
+          <path d="M428 77H450" class="d-ln" marker-end="url(#ar)"/>
+          <rect x="452" y="52" width="120" height="50" rx="7" class="d-box acc"/><text x="512" y="74" class="d-t">Test</text><text x="512" y="92" class="d-s" lang="fr">échec = blocage</text><text x="512" y="92" class="d-s" lang="en">fail = blocked</text>
+          <path d="M588 68H626" class="d-ln" marker-end="url(#ar)"/>
+          <rect x="628" y="40" width="130" height="56" rx="8" class="d-box"/>
+          <text x="693" y="64" class="d-t" lang="fr">Artefact</text><text x="693" y="64" class="d-t" lang="en">Artifact</text><text x="693" y="84" class="d-s" lang="fr">archivé</text><text x="693" y="84" class="d-s" lang="en">archived</text>
+          <rect x="148" y="136" width="210" height="50" rx="8" class="d-box"/>
+          <text x="253" y="157" class="d-t">Docker multi-stage</text><text x="253" y="175" class="d-s">non-root · HEALTHCHECK</text>
+          <path d="M358 161H392" class="d-ln" marker-end="url(#ar)"/>
+          <rect x="394" y="136" width="194" height="50" rx="8" class="d-box"/>
+          <text x="491" y="157" class="d-t">Docker Compose</text><text x="491" y="175" class="d-s">API + PostgreSQL</text>
+          <rect x="628" y="120" width="282" height="70" rx="8" class="d-zone dash"/>
+          <text x="769" y="146" class="d-s mono-t" lang="fr">en cours</text><text x="769" y="146" class="d-s mono-t" lang="en">in progress</text>
+          <text x="769" y="168" class="d-t">Kubernetes · IaC · monitoring</text>
+        </svg>
+        </div>
+      </div>
+      <div class="cols">
+        <div class="block">
+          <h4><span lang="fr">Ce que j'ai fait</span><span lang="en">What I did</span></h4>
+          <ul>
+            <li><span lang="fr">Écrit un pipeline Jenkins déclaratif (Checkout, Build, Test) déclenché à chaque push, avec archivage de l'artefact ; un test en échec bloque la livraison.</span><span lang="en">Wrote a declarative Jenkins pipeline (Checkout, Build, Test) triggered on every push, with artifact archiving; a failing test blocks delivery.</span></li>
+            <li><span lang="fr">Écrit les tests d'authentification (Jest, Supertest, SQLite en mémoire).</span><span lang="en">Wrote the authentication tests (Jest, Supertest, in-memory SQLite).</span></li>
+            <li><span lang="fr">Construit une image Docker multi-stage non-root avec HEALTHCHECK, et orchestré l'API et PostgreSQL avec Docker Compose.</span><span lang="en">Built a multi-stage, non-root Docker image with HEALTHCHECK, and ran the API and PostgreSQL with Docker Compose.</span></li>
+          </ul>
+        </div>
+        <div class="block">
+          <h4><span lang="fr">Méthode</span><span lang="en">Workflow</span></h4>
+          <p><span lang="fr">Tickets Jira, une pull request par fonctionnalité. L'application : API Express avec JWT, front Next.js, et réservation avec détection des conflits de créneau (HTTP 409).</span><span lang="en">Jira tickets, one pull request per feature. The app: Express API with JWT, Next.js front end, and booking with time-slot conflict detection (HTTP 409).</span></p>
+          <h4><span lang="fr">En cours</span><span lang="en">In progress</span></h4>
+          <p><span lang="fr">Déploiement Kubernetes, infrastructure as code, monitoring et contrôles de sécurité du pipeline (OWASP Top 10 CI/CD).</span><span lang="en">Kubernetes deployment, infrastructure as code, monitoring and pipeline security checks (OWASP Top 10 CI/CD).</span></p>
+        </div>
+      </div>
+      <div class="case-foot">
+        <ul class="stack mono"><li>Jenkins</li><li>Docker</li><li>Compose</li><li>Jest</li><li>Node.js</li><li>Next.js</li><li>PostgreSQL</li><li>Jira</li></ul>
+        <a class="link" href="https://github.com/Abdoulnasse-8/SmartCampus" rel="noopener"><span lang="fr">Code source</span><span lang="en">Source code</span> →</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- More projects -->
+  <div class="more reveal">
+    <h3 class="mini"><span lang="fr">Autres projets</span><span lang="en">Other projects</span></h3>
+    <ul class="more-grid">
+      <li><a href="https://github.com/Abdoulnasse-8/CabinetMedical" rel="noopener"><b><span lang="fr">Cabinet médical</span><span lang="en">Medical practice app</span></b><span lang="fr">API REST Spring Boot conteneurisée, JWT, BCrypt, 3 rôles. Projet d'équipe.</span><span lang="en">Containerized Spring Boot REST API, JWT, BCrypt, 3 roles. Team project.</span></a></li>
+      <li><a href="https://github.com/Abdoulnasse-8/ai-project" rel="noopener"><b><span lang="fr">Agent Connect 5</span><span lang="en">Connect 5 agent</span></b><span lang="fr">Minimax avec élagage alpha-bêta. Ma part : la fonction d'évaluation.</span><span lang="en">Minimax with alpha-beta pruning. My part: the evaluation function.</span></a></li>
+      <li><a href="https://github.com/Abdoulnasse-8/born2beroot" rel="noopener"><b>Born2beroot · 1337</b><span lang="fr">Durcissement d'un serveur Debian : SSH, UFW, sudo, politique de mots de passe.</span><span lang="en">Hardening a Debian server: SSH, UFW, sudo, password policy.</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="wrap section" id="parcours">
+  <header class="sec-head">
+    <p class="kicker mono">02 / <span lang="fr">parcours</span><span lang="en">experience</span></p>
+    <h2><span lang="fr">Expérience et formation</span><span lang="en">Experience and education</span></h2>
+  </header>
+  <ol class="timeline">
+    <li class="reveal">
+      <p class="when mono"><span lang="fr">sept. 2025 – nov. 2026</span><span lang="en">Sep 2025 – Nov 2026</span></p>
+      <div>
+        <h3><span lang="fr">Stagiaire Développeur Full-Stack</span><span lang="en">Full-Stack Developer Intern</span> · Dev4Smart</h3>
+        <p class="sub"><span lang="fr">Télétravail, équipe internationale · plateforme de documentation d'API « Dev4smart Docs »</span><span lang="en">Remote, international team · API documentation platform “Dev4smart Docs”</span></p>
+        <ul>
+          <li><span lang="fr">Développé la plateforme, son API REST et l'espace d'administration ; rédigé la documentation technique en français et en anglais.</span><span lang="en">Built the platform, its REST API and the admin area; wrote the technical documentation in French and English.</span></li>
+          <li><span lang="fr">Conçu une sandbox qui exécute chaque endpoint depuis la documentation et génère l'exemple cURL.</span><span lang="en">Designed a sandbox that runs each endpoint from the docs and generates the cURL example.</span></li>
+          <li><span lang="fr">Sécurisé les accès : JWT, mots de passe et clés d'API hachés (bcrypt), 3 rôles, requêtes SQL paramétrées.</span><span lang="en">Secured access: JWT, passwords and API keys hashed (bcrypt), 3 roles, parameterized SQL queries.</span></li>
+        </ul>
+        <ul class="stack mono"><li>Next.js 14</li><li>TypeScript</li><li>Node.js/Express</li><li>MySQL</li><li>JWT</li></ul>
+      </div>
+    </li>
+    <li class="reveal">
+      <p class="when mono">2024 – 2027</p>
+      <div>
+        <h3><span lang="fr">Cycle ingénieur, Génie Informatique</span><span lang="en">Engineering degree, Computer Science</span> · ENSA Khouribga</h3>
+        <p class="sub"><span lang="fr">Option Sécurité, Cloud &amp; Ingénierie Logicielle · moyenne de 2<sup>e</sup> année 15,78/20 · Cloud Computing &amp; Virtualisation 16/20</span><span lang="en">Security, Cloud &amp; Software Engineering track · 2nd-year average 15.78/20 · Cloud Computing &amp; Virtualization 16/20</span></p>
+      </div>
+    </li>
+    <li class="reveal">
+      <p class="when mono">2025 – <span lang="fr">sept.</span><span lang="en">Sep</span> 2026</p>
+      <div>
+        <h3><span lang="fr">École 1337 (42 Network), ancien étudiant</span><span lang="en">1337 School (42 Network), former student</span></h3>
+        <p class="sub"><span lang="fr">Apprentissage par projets et entre pairs : C/C++, algorithmique, Linux.</span><span lang="en">Project-based, peer-to-peer learning: C/C++, algorithms, Linux.</span></p>
+      </div>
+    </li>
+    <li class="reveal">
+      <p class="when mono">2021 – 2024</p>
+      <div>
+        <h3><span lang="fr">DEUG Mathématiques &amp; Informatique</span><span lang="en">DEUG (2-year degree) in Mathematics &amp; Computer Science</span></h3>
+        <p class="sub"><span lang="fr">Faculté des Sciences Dhar El Mahraz, Fès</span><span lang="en">Faculty of Sciences Dhar El Mahraz, Fez</span></p>
+      </div>
+    </li>
+  </ol>
+
+  <div class="engage reveal">
+    <figure>
+      <img src="assets/img/open-source-days.webp" loading="lazy" decoding="async" width="900" height="675" alt="Abdoul Nasser aux Open Source Days 2025–2026">
+    </figure>
+    <div>
+      <h3 class="mini"><span lang="fr">Engagement</span><span lang="en">Leadership</span></h3>
+      <p><b>Open Source Days 2025–2026</b> · <span lang="fr">plus de 200 participants · adjoint au responsable de la cellule Conférences &amp; Workshops : coordination de l'équipe, programme et intervenants.</span><span lang="en">200+ attendees · deputy lead of the Talks &amp; Workshops team: team coordination, programme and speakers.</span></p>
+      <p><b><span lang="fr">Journée culturelle nigérienne (JCN), 22<sup>e</sup> édition</span><span lang="en">Nigerien Cultural Day (JCN), 22nd edition</span></b> · <span lang="fr">membre de l'organisation, adjoint au responsable sport.</span><span lang="en">organizing team, deputy head of sports.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="wrap section" id="competences">
+  <header class="sec-head">
+    <p class="kicker mono">03 / <span lang="fr">compétences</span><span lang="en">skills</span></p>
+    <h2><span lang="fr">Ce que j'utilise, et ce que j'apprends</span><span lang="en">What I use, and what I am learning</span></h2>
+  </header>
+  <div class="skills">
+    <div class="sk reveal"><h3>Cloud</h3><p>AWS (IAM, VPC, EC2, S3, ECS Fargate, ECR, ALB, Secrets Manager) · Microsoft Azure <span lang="fr">(VM, réseaux virtuels)</span><span lang="en">(VMs, virtual networks)</span> · Oracle Cloud (OCI)</p></div>
+    <div class="sk reveal"><h3>DevOps</h3><p>Docker, Docker Compose, Jenkins, Terraform <span lang="fr">(projet ECS)</span><span lang="en">(ECS project)</span>, Git, Jira, <span lang="fr">scripts Python</span><span lang="en">Python scripting</span></p></div>
+    <div class="sk reveal"><h3><span lang="fr">Sécurité</span><span lang="en">Security</span></h3><p>HTTPS/TLS, <span lang="fr">gestion des identités et des accès, moindre privilège, gestion des secrets, durcissement Linux, OWASP Top 10</span><span lang="en">identity and access management, least privilege, secrets management, Linux hardening, OWASP Top 10</span></p></div>
+    <div class="sk reveal"><h3><span lang="fr">Réseau &amp; systèmes</span><span lang="en">Networks &amp; systems</span></h3><p>TCP/IP, DNS, reverse proxy, <span lang="fr">pare-feu</span><span lang="en">firewall</span> (UFW), SSH, Linux/UNIX</p></div>
+    <div class="sk reveal"><h3><span lang="fr">Développement</span><span lang="en">Development</span></h3><p>Python/FastAPI, Java/Spring Boot, Node.js/Express, Next.js/React, TypeScript, SQL (MySQL, PostgreSQL), C/C++</p></div>
+    <div class="sk learn reveal"><h3><span lang="fr">En apprentissage</span><span lang="en">Learning now</span></h3><p>Kubernetes, <span lang="fr">monitoring</span><span lang="en">monitoring</span> (Prometheus, Grafana), OCI DevOps Professional</p></div>
+  </div>
+
+  <div class="certs reveal">
+    <h3 class="mini">Certifications</h3>
+    <ul>
+      <li><b>AWS Certified Cloud Practitioner (CLF-C02)</b><span class="mono"><span lang="fr">oct. 2026</span><span lang="en">Oct 2026</span></span></li>
+      <li><b>Oracle Cloud Infrastructure Certified Foundations Associate</b><span class="mono"><span lang="fr">sept. 2026</span><span lang="en">Sep 2026</span></span></li>
+    </ul>
+    <p class="muted"><span lang="fr">Formations :</span><span lang="en">Training:</span> Red Hat System Administration I (RH124) · Docker &amp; Kubernetes (Missing Layer, 1337) · Cisco CCNA ITN</p>
+  </div>
+</section>
+
+<!-- ============ NOTES ============ -->
+<section class="wrap section" id="notes">
+  <header class="sec-head">
+    <p class="kicker mono">04 / notes</p>
+    <h2><span lang="fr">Ce que mes projets m'ont appris</span><span lang="en">What my projects taught me</span></h2>
+  </header>
+  <div class="notes">
+    <details class="note reveal">
+      <summary><span class="mono n">#1</span><span lang="fr">Une CVE critique trouvée avant la production</span><span lang="en">A critical CVE found before production</span></summary>
+      <p><span lang="fr">J'avais activé le scan à la publication sur Amazon ECR, presque par principe. Il a signalé une vulnérabilité critique dans zlib, venue de l'image Alpine de base et non de mon code. La leçon : ce qu'on n'écrit pas soi-même fait aussi partie de la surface d'attaque. En production, le pipeline doit échouer sur toute vulnérabilité critique, et l'image de base doit être mise à jour régulièrement.</span><span lang="en">I had turned on scan-on-push in Amazon ECR, almost as a formality. It flagged a critical vulnerability in zlib, coming from the Alpine base image rather than my code. The lesson: what you don't write yourself is part of the attack surface too. In production, the pipeline must fail on any critical finding, and the base image must be updated regularly.</span></p>
+    </details>
+    <details class="note reveal">
+      <summary><span class="mono n">#2</span><span lang="fr">Rôle d'exécution ≠ rôle de tâche sur ECS</span><span lang="en">Execution role ≠ task role on ECS</span></summary>
+      <p><span lang="fr">ECS utilise deux rôles IAM distincts. Le rôle d'exécution sert à ECS lui-même : récupérer l'image, écrire les logs, lire les secrets au démarrage. Le rôle de tâche sert au code de l'application ; dans mon projet, il ne peut qu'envoyer des traces à X-Ray. Les séparer, c'est appliquer le moindre privilège : si le code est compromis, il ne peut pas lire les secrets des autres services.</span><span lang="en">ECS uses two separate IAM roles. The execution role is for ECS itself: pull the image, write logs, read secrets at startup. The task role is for the application code; in my project it can only send traces to X-Ray. Separating them is least privilege in practice: if the code is compromised, it cannot read other services' secrets.</span></p>
+    </details>
+    <details class="note reveal">
+      <summary><span class="mono n">#3</span><span lang="fr">Un lab AWS complet pour environ 0,50 $</span><span lang="en">A full AWS lab for about $0.50</span></summary>
+      <p><span lang="fr">La pile complète (NAT, ALB, Redis, Fargate) coûte environ 0,20 $ de l'heure. Sur le compte gratuit, une politique d'organisation bloquait ECS et ECR ; je suis passé au plan payant avec une limite de dépenses et une alerte budgétaire. Comme tout est en Terraform, j'ai déployé, collecté les preuves en moins de deux heures, puis tout détruit. L'infrastructure as code, c'est aussi la maîtrise du coût.</span><span lang="en">The full stack (NAT, ALB, Redis, Fargate) costs about $0.20 per hour. On the free account, an organization policy blocked ECS and ECR; I moved to the paid plan with a spending limit and a budget alert. Since everything is in Terraform, I deployed, collected evidence in under two hours, then destroyed it all. Infrastructure as code is also cost control.</span></p>
+    </details>
+  </div>
+</section>
+
+<!-- ============ ABOUT + CONTACT ============ -->
+<section class="wrap section about" id="contact">
+  <div class="about-text reveal">
+    <p class="kicker mono">05 / <span lang="fr">à propos</span><span lang="en">about</span></p>
+    <h2><span lang="fr">De Niamey à Khouribga</span><span lang="en">From Niamey to Khouribga</span></h2>
+    <p><span lang="fr">Je suis nigérien, originaire de Niamey. Arrivé au Maroc en 2021 comme boursier de l'AMCI et de l'État du Niger, j'ai fait un DEUG à Fès, puis l'École 1337 et l'ENSA Khouribga. Mon objectif à long terme : aider à bâtir une infrastructure cloud fiable et souveraine pour le Niger.</span><span lang="en">I am Nigerien, from Niamey. I came to Morocco in 2021 on AMCI and Niger government scholarships, did a two-year degree in Fez, then 1337 School and ENSA Khouribga. My long-term goal: help build reliable, sovereign cloud infrastructure for Niger.</span></p>
+    <p class="muted"><span lang="fr">Langues : français (courant), anglais (B2, à l'aise à l'oral), haoussa et zarma (maternelles).</span><span lang="en">Languages: French (fluent), English (B2, comfortable speaking), Hausa and Zarma (native).</span></p>
+  </div>
+  <div class="contact-card reveal">
+    <h3><span lang="fr">Travaillons ensemble</span><span lang="en">Let's work together</span></h3>
+    <p class="muted"><span lang="fr">Stage PFE de 6 mois en cloud, DevOps ou DevSecOps, dès février 2027. Mobile dans tout le Maroc.</span><span lang="en">6-month internship in cloud, DevOps or DevSecOps, from February 2027. Mobile anywhere in Morocco.</span></p>
+    <ul class="contact-list">
+      <li><a href="mailto:hammatinniabdoulnasser2@gmail.com"><span class="mono lbl">email</span>hammatinniabdoulnasser2@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/abdoul-nasser-hamma-tinni" rel="noopener"><span class="mono lbl">linkedin</span>abdoul-nasser-hamma-tinni</a></li>
+      <li><a href="https://github.com/Abdoulnasse-8" rel="noopener"><span class="mono lbl">github</span>Abdoulnasse-8</a></li>
+    </ul>
+    <button class="btn primary copy" type="button" data-copy="hammatinniabdoulnasser2@gmail.com"><span lang="fr">Copier l'email</span><span lang="en">Copy email</span></button>
+    <span class="copied mono" aria-live="polite"></span>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>© 2026 Abdoul Nasser Hamma Tinni</p>
+    <p class="mono"><span lang="fr">Déployé par un pipeline GitHub Actions : validation HTML, vérification des liens, audit Lighthouse, puis publication.</span><span lang="en">Deployed by a GitHub Actions pipeline: HTML validation, link checking, Lighthouse audit, then publishing.</span> <a href="https://github.com/Abdoulnasse-8/abdoulnasse-8.github.io" rel="noopener"><span lang="fr">Voir le dépôt</span><span lang="en">See the repo</span> →</a></p>
+  </div>
+</footer>
 </body>
 </html>
